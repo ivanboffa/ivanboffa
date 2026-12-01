@@ -1,41 +1,30 @@
-# Hi, I'm Ivan 👋
+## Ivan Boffa
 
-**Marketing Analyst & Data Scientist** · Statistical Modelling · Data Engineering · Machine Learning · Customer Analytics
+Marketing Analyst & Data Scientist based in Groningen, Netherlands.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ivan--boffa-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivan-boffa)
-[![Email](https://img.shields.io/badge/Email-ivan.boffa.1%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:ivan.boffa.1@gmail.com)
-![Location](https://img.shields.io/badge/Groningen-Netherlands-555?logo=googlemaps&logoColor=white)
+I work on customer and marketing data end to end: collecting it (Python, APIs, scraping), structuring it in SQL, and modelling it in R and Python to support pricing, targeting and retention decisions.
 
-I build end-to-end analytical pipelines and turn them into commercial decisions: from collecting the data (Python scraping, REST APIs) and modelling it in SQL, to statistical inference and machine learning in R and Python.
+Currently Data Analyst Intern at Blauw Research (Rotterdam), working on sponsorship effectiveness and KPI reporting. MSc Marketing Analytics & Data Science at the University of Groningen (expected February 2027); BSc Economics & Big Data at Roma Tre University.
 
-- 💼 **Data Analyst Intern** at **Blauw Research** (Rotterdam): sponsorship effectiveness measurement and KPI reporting
-- 🎓 **MSc Marketing Analytics & Data Science**, University of Groningen (expected Feb 2027) · BSc Economics & Big Data, Roma Tre University
-- 🛒 Founded a data-driven resale business: **2,000+ transactions**, **4.8/5** over 1,200+ verified reviews
-- 🏆 **1st place**, Brand Extension Proposal Competition, University of Groningen (2026)
-- 🌍 Italian (native) · English (C1) · Russian (B2) · Spanish (A2) · EU work authorisation
+Before the MSc I ran my own resale business on online marketplaces (2,000+ transactions, 4.8/5 over 1,200+ reviews), which is where most of my interest in pricing and customer behaviour comes from.
 
-## 🛠️ Toolbox
+### Selected projects
 
-- **Languages:** R · Python · SQL
-- **Statistics & econometrics:** logistic / multinomial logit · Tobit & two-part models · Poisson & negative binomial · VAR, Granger causality, IRF · MICE · EFA / PCA
-- **Machine learning:** gradient boosting · random forest · CART · K-Means & hierarchical clustering · cross-validation
-- **NLP:** LDA topic modelling · text preprocessing
-- **Data engineering:** ETL pipelines · PostgreSQL / Supabase · Azure Data Studio · GitHub Actions · REST APIs & web scraping
-- **Tools:** RStudio · Jupyter · VS Code · Tableau · Next.js / Vercel · Git
-
-## 🔭 Featured projects
-
-| Project | What it answers | Stack |
+| Project | Question | Methods |
 |---|---|---|
-| [**Customer Churn Prediction**](https://github.com/ivanboffa/Customer-Churn-Prediction-ML) | Which subscribers will cancel next month, and how many retention offers maximise profit? | Python · Logit · Random Forest · Gradient Boosting |
-| [**Vinted Market Intelligence**](https://github.com/ivanboffa/vinted-scraper) | What makes a second-hand item sell? Listings tracked from listing to sale, every 30 minutes | Python · async scraping · Supabase / PostgreSQL · GitHub Actions |
-| [**NYC Taxi Market**](https://github.com/ivanboffa/Getting-Your-Fair-Share-Data-Driven-Insights-into-the-NYC-Taxi-Market) | Where should a cab driver start the morning, and what makes passengers tip? | R · Multinomial logit · Tobit · Negative Binomial |
-| [**Instagram Engagement NLP**](https://github.com/ivanboffa/Instagram-Engagement-Analytics-NLP) | What content drives engagement for travel creators? | Python scraping · R · LDA topic modelling · Regression |
-| [**Marketing Mix Modeling (VAR)**](https://github.com/ivanboffa/Marketing-Mix-Modeling-VAR-Analysis) | Do price and advertising really drive sales over time? | R · Vector Autoregression · IRF / FEVD |
-| [**E-Commerce Conversion Pipeline**](https://github.com/ivanboffa/E-Commerce-Conversion-Pipeline-R-SQL) | What drives online conversion? From raw tables to model | SQL · R · MICE imputation · Logistic regression |
-| [**Loyalty Campaign Incrementality**](https://github.com/ivanboffa/Loyalty-Campaign-Incrementality-Analysis) | Did a gamified loyalty campaign actually lift sales? | R · Funnel analysis · Linear regression |
-| [**Consumer Segmentation**](https://github.com/ivanboffa/Consumer-Segmentation-Clustering-Analysis) | Which consumer segments exist in the organic food market? | R · Ward's hierarchical · K-Means · Mclust |
+| [Customer Churn Prediction](https://github.com/ivanboffa/Customer-Churn-Prediction-ML) | Which subscribers will cancel next month, and how many retention offers are worth sending? | Python, logistic regression, random forest, gradient boosting, profit curve |
+| [Vinted Market Intelligence](https://github.com/ivanboffa/vinted-scraper) | What makes a second-hand item sell, and how fast? | Python, async scraping, PostgreSQL (Supabase), GitHub Actions |
+| [NYC Taxi Market](https://github.com/ivanboffa/Getting-Your-Fair-Share-Data-Driven-Insights-into-the-NYC-Taxi-Market) | Where should a driver start the morning shift, and what drives tipping? | R, multinomial logit, Tobit, negative binomial |
+| [Instagram Engagement](https://github.com/ivanboffa/Instagram-Engagement-Analytics-NLP) | Which content features drive engagement for travel creators? | Python, R, sentiment analysis, LDA, regression |
+| [Marketing Mix Modelling](https://github.com/ivanboffa/Marketing-Mix-Modeling-VAR-Analysis) | How do price and advertising affect sales over time? | R, VAR, Granger causality, impulse responses |
+| [E-Commerce Conversion](https://github.com/ivanboffa/E-Commerce-Conversion-Pipeline-R-SQL) | Which session and customer factors drive conversion? | SQL, R, multiple imputation, logistic regression |
+| [Loyalty Campaign Incrementality](https://github.com/ivanboffa/Loyalty-Campaign-Incrementality-Analysis) | Did a gamified loyalty campaign increase sales? | R, funnel analysis, regression |
+| [Consumer Segmentation](https://github.com/ivanboffa/Consumer-Segmentation-Clustering-Analysis) | What consumer segments exist in the organic spread market? | R, hierarchical clustering, k-means |
 
-## 📫 Let's talk
-Open to roles in **data science, marketing analytics and customer analytics**.
-Reach me on [LinkedIn](https://www.linkedin.com/in/ivan-boffa) or at [ivan.boffa.1@gmail.com](mailto:ivan.boffa.1@gmail.com).
+### Tools
+
+R, Python, SQL (PostgreSQL), pandas, scikit-learn, statsmodels, tidyverse, Git, GitHub Actions, Tableau.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/ivan-boffa) · ivan.boffa.1@gmail.com
