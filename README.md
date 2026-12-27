@@ -33,7 +33,7 @@ I work on customer and marketing data end to end: collecting it with Python, API
 |---|---|---|
 | **[Customer Churn Prediction](https://github.com/ivanboffa/Customer-Churn-Prediction-ML)** | Send 643 retention offers instead of the 800 budgeted, for about €11,400 expected profit | Python, logistic regression, random forest, gradient boosting |
 | **[Data Market](https://github.com/ivanboffa/Data-Market-Sales-Prediction)** | First of 21 teams on the public leaderboard of a prediction competition with a limited data budget | Python, lasso, stability selection, active learning |
-| **[NYC Taxi Market](https://github.com/ivanboffa/NYC-Taxi-Market-Analysis)** | Where a driver should start the morning shift, and why an airport pickup adds $2.59 to the expected tip | R, multinomial logit, Tobit, negative binomial |
+| **[NYC Taxi Market](https://github.com/ivanboffa/NYC-Taxi-Market-Analysis)** | Start the morning in the Upper West Side, with about twice the average pickups; an airport pickup adds $2.59 to the expected tip | R, multinomial logit, Tobit, negative binomial |
 | **[Marketing Mix Model](https://github.com/ivanboffa/Marketing-Mix-Modeling-VAR-Analysis)** | Price (elasticity −1.39) is the main lever; the effect of advertising is gone within five weeks | R, VAR, Granger causality, impulse responses |
 | **[Consumer Segmentation](https://github.com/ivanboffa/Consumer-Segmentation-Clustering-Analysis)** | The two target segments cover 65% of the market, not the 40% management expected | R, hierarchical clustering, k-means, Mclust |
 | **[Vinted Market Tracker](https://github.com/ivanboffa/vinted-scraper)** | A pipeline that followed about 200k second-hand listings from first appearance to sale | Python, asyncio, PostgreSQL, GitHub Actions |
