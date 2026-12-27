@@ -13,6 +13,7 @@ Before the MSc I ran my own resale business on online marketplaces (2,000+ trans
 | Project | Question | Methods |
 |---|---|---|
 | [Customer Churn Prediction](https://github.com/ivanboffa/Customer-Churn-Prediction-ML) | Which subscribers will cancel next month, and how many retention offers are worth sending? | Python, logistic regression, random forest, gradient boosting, profit curve |
+| [Data Market](https://github.com/ivanboffa/Data-Market-Sales-Prediction) | Which labels and features are worth paying for when the data budget is limited? | Python, lasso, ridge, stability selection, active learning |
 | [Vinted Market Intelligence](https://github.com/ivanboffa/vinted-scraper) | What makes a second-hand item sell, and how fast? | Python, async scraping, PostgreSQL (Supabase), GitHub Actions |
 | [NYC Taxi Market](https://github.com/ivanboffa/Getting-Your-Fair-Share-Data-Driven-Insights-into-the-NYC-Taxi-Market) | Where should a driver start the morning shift, and what drives tipping? | R, multinomial logit, Tobit, negative binomial |
 | [Instagram Engagement](https://github.com/ivanboffa/Instagram-Engagement-Analytics-NLP) | Which content features drive engagement for travel creators? | Python, R, sentiment analysis, LDA, regression |
