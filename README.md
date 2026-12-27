@@ -43,9 +43,7 @@ I work on customer and marketing data end to end: collecting it with Python, API
 
 ## Tools
 
-| | |
-|---|---|
-| **Languages** | Python, R, SQL (PostgreSQL) |
-| **Modelling** | regression and regularisation, tree ensembles, choice and count models, time series, clustering, text mining |
-| **Libraries** | pandas, scikit-learn, statsmodels, tidyverse |
-| **Workflow** | Git, GitHub Actions, Tableau |
+- **Languages:** Python, R, SQL (PostgreSQL)
+- **Modelling:** regression and regularisation, tree ensembles, choice and count models, time series, clustering, text mining
+- **Libraries:** pandas, scikit-learn, statsmodels, tidyverse
+- **Workflow:** Git, GitHub Actions, Tableau
