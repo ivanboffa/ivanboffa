@@ -1,9 +1,11 @@
+<p>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/header-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img src="assets/header-light.svg" width="100%" alt="Ivan Boffa, marketing analyst and data scientist. Pricing, targeting and retention, from raw data to a decision.">
 </picture>
+</p>
 
 I work on customer and marketing data end to end: collecting it with Python, APIs and scraping, structuring it in SQL, and modelling it in R and Python to support pricing, targeting and retention decisions.
 
