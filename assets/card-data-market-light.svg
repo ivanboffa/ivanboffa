@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" width="760" height="506" role="img" aria-label="Line chart: prediction error (RMSE) falls from 7.63 at the start to 3.84 after the last purchase." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Line chart: prediction error (RMSE) falls from 7.63 at the start to 3.84 after the last purchase.</title>
+<rect x="1" y="1" width="758" height="504" rx="14" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<text x="30" y="60" font-size="33" fill="#191919" font-weight="600">Prediction error halved on a fixed budget</text>
+<text x="30" y="96" font-size="22" fill="#59636e">RMSE after each data purchase; the last two on the public test set</text>
+<line x1="68" y1="390" x2="730" y2="390" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="54" y="397" font-size="21" fill="#59636e" text-anchor="end">0</text>
+<line x1="68" y1="329" x2="730" y2="329" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="336" font-size="21" fill="#59636e" text-anchor="end">2</text>
+<line x1="68" y1="268" x2="730" y2="268" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="275" font-size="21" fill="#59636e" text-anchor="end">4</text>
+<line x1="68" y1="207" x2="730" y2="207" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="214" font-size="21" fill="#59636e" text-anchor="end">6</text>
+<line x1="68" y1="146" x2="730" y2="146" stroke="#e7e7e7" stroke-width="1"/>
+<text x="54" y="153" font-size="21" fill="#59636e" text-anchor="end">8</text>
+<path d="M123.167 390L123.167 157.285L233.5 164.91L343.833 164.605L454.167 240.855L564.5 271.355L674.833 272.88L674.833 390z" fill="#257de0" fill-opacity="0.10"/>
+<polyline points="123.167,157.285 233.5,164.91 343.833,164.605 454.167,240.855 564.5,271.355 674.833,272.88" fill="none" stroke="#257de0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="123.167" cy="157.285" r="8" fill="#257de0" stroke="#ffffff" stroke-width="3"/>
+<text x="123.167" y="418" font-size="21" fill="#59636e" text-anchor="middle">Start</text>
+<text x="123.167" y="193.285" font-size="24" fill="#191919" font-weight="600" text-anchor="middle">7.63</text>
+<circle cx="233.5" cy="164.91" r="8" fill="#257de0" stroke="#ffffff" stroke-width="3"/>
+<text x="233.5" y="418" font-size="21" fill="#59636e" text-anchor="middle">300 labels</text>
+<circle cx="343.833" cy="164.605" r="8" fill="#257de0" stroke="#ffffff" stroke-width="3"/>
+<text x="343.833" y="418" font-size="21" fill="#59636e" text-anchor="middle">500 labels</text>
+<circle cx="454.167" cy="240.855" r="8" fill="#257de0" stroke="#ffffff" stroke-width="3"/>
+<text x="454.167" y="418" font-size="21" fill="#59636e" text-anchor="middle">Previews</text>
+<circle cx="564.5" cy="271.355" r="8" fill="#257de0" stroke="#ffffff" stroke-width="3"/>
+<text x="564.5" y="418" font-size="21" fill="#59636e" text-anchor="middle">41 features</text>
+<circle cx="674.833" cy="272.88" r="8" fill="#257de0" stroke="#ffffff" stroke-width="3"/>
+<text x="674.833" y="418" font-size="21" fill="#59636e" text-anchor="middle">195 labels</text>
+<text x="674.833" y="252.88" font-size="24" fill="#191919" font-weight="600" text-anchor="middle">3.84</text>
+<line x1="30" y1="444" x2="730" y2="444" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="30" y="482" font-size="24" fill="#191919" font-weight="600">Data Market</text>
+<text x="730" y="482" font-size="21" fill="#59636e" text-anchor="end">Python · lasso</text>
+</svg>

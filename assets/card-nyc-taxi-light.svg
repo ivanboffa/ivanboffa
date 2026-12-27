@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" width="760" height="506" role="img" aria-label="Bar chart: predicted morning pickups are 17.5 in the Upper West Side, 14.6 in Yorkville and 14.5 in Lenox Hill, against a Manhattan average of 8.0." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Bar chart: predicted morning pickups are 17.5 in the Upper West Side, 14.6 in Yorkville and 14.5 in Lenox Hill, against a Manhattan average of 8.0.</title>
+<rect x="1" y="1" width="758" height="504" rx="14" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<text x="30" y="60" font-size="33" fill="#191919" font-weight="600">Best morning start: the Upper West Side</text>
+<text x="30" y="96" font-size="22" fill="#59636e">Predicted pickups per zone, 6–11 am on a typical weekday</text>
+<text x="254" y="180.667" font-size="22" fill="#191919" text-anchor="end">Upper West Side North</text>
+<path d="M270 160.667H651q5 0 5 5V179.667q0 5 -5 5H270z" fill="#257de0"/>
+<text x="668" y="180.667" font-size="22" fill="#191919" font-weight="600">17.5</text>
+<text x="254" y="226" font-size="22" fill="#191919" text-anchor="end">Upper West Side South</text>
+<path d="M270 206H651q5 0 5 5V225q0 5 -5 5H270z" fill="#257de0"/>
+<text x="668" y="226" font-size="22" fill="#191919" font-weight="600">17.5</text>
+<text x="254" y="271.333" font-size="22" fill="#191919" text-anchor="end">Yorkville East</text>
+<path d="M270 251.333H586.703q5 0 5 5V270.333q0 5 -5 5H270z" fill="#c3cad3"/>
+<text x="603.703" y="271.333" font-size="22" fill="#191919" font-weight="600">14.6</text>
+<text x="254" y="316.667" font-size="22" fill="#191919" text-anchor="end">Yorkville West</text>
+<path d="M270 296.667H586.703q5 0 5 5V315.667q0 5 -5 5H270z" fill="#c3cad3"/>
+<text x="603.703" y="316.667" font-size="22" fill="#191919" font-weight="600">14.6</text>
+<text x="254" y="362" font-size="22" fill="#191919" text-anchor="end">Lenox Hill East</text>
+<path d="M270 342H584.942q5 0 5 5V361q0 5 -5 5H270z" fill="#c3cad3"/>
+<text x="601.942" y="362" font-size="22" fill="#191919" font-weight="600">14.5</text>
+<text x="254" y="407.333" font-size="22" fill="#191919" text-anchor="end">Lenox Hill West</text>
+<path d="M270 387.333H584.942q5 0 5 5V406.333q0 5 -5 5H270z" fill="#c3cad3"/>
+<text x="601.942" y="407.333" font-size="22" fill="#191919" font-weight="600">14.5</text>
+<line x1="270" y1="150" x2="270" y2="422" stroke="#c2c2c2" stroke-width="1.5"/>
+<line x1="445.715" y1="144" x2="445.715" y2="422" stroke="#59636e" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="445.715" y="136" font-size="21" fill="#59636e" text-anchor="middle">Manhattan average 8.0</text>
+<line x1="30" y1="444" x2="730" y2="444" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="30" y="482" font-size="24" fill="#191919" font-weight="600">NYC taxi market</text>
+<text x="730" y="482" font-size="21" fill="#59636e" text-anchor="end">R · count models</text>
+</svg>

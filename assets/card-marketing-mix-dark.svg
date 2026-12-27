@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 506" width="760" height="506" role="img" aria-label="Bar chart: past sales explain 83.2% of the 13-week sales forecast variance, own price 13.3%, own advertising 2.7%, competitor advertising 0.5% and competitor price 0.2%." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Bar chart: past sales explain 83.2% of the 13-week sales forecast variance, own price 13.3%, own advertising 2.7%, competitor advertising 0.5% and competitor price 0.2%.</title>
+<rect x="1" y="1" width="758" height="504" rx="14" fill="#0d1117" stroke="#3d444d" stroke-width="2"/>
+<text x="30" y="60" font-size="33" fill="#f0f6fc" font-weight="600">Price moves sales more than advertising</text>
+<text x="30" y="96" font-size="22" fill="#9198a1">What explains the 13-week sales forecast variance (VAR model)</text>
+<text x="254" y="168.4" font-size="22" fill="#f0f6fc" text-anchor="end">Past sales</text>
+<path d="M270 148.4H651q5 0 5 5V167.4q0 5 -5 5H270z" fill="#4a525d"/>
+<text x="668" y="168.4" font-size="22" fill="#f0f6fc" font-weight="600">83.2%</text>
+<text x="254" y="225.2" font-size="22" fill="#f0f6fc" text-anchor="end">Own price</text>
+<path d="M270 205.2H326.704q5 0 5 5V224.2q0 5 -5 5H270z" fill="#338ced"/>
+<text x="343.704" y="225.2" font-size="22" fill="#f0f6fc" font-weight="600">13.3%</text>
+<text x="254" y="282" font-size="22" fill="#f0f6fc" text-anchor="end">Own advertising</text>
+<path d="M270 262H277.526q5 0 5 5V281q0 5 -5 5H270z" fill="#4a525d"/>
+<text x="294.526" y="282" font-size="22" fill="#f0f6fc" font-weight="600">2.7%</text>
+<text x="254" y="338.8" font-size="22" fill="#f0f6fc" text-anchor="end">Competitor advertising</text>
+<path d="M270 318.8H270q3 0 3 3V339.8q0 3 -3 3H270z" fill="#4a525d"/>
+<text x="285" y="338.8" font-size="22" fill="#f0f6fc" font-weight="600">0.5%</text>
+<text x="254" y="395.6" font-size="22" fill="#f0f6fc" text-anchor="end">Competitor price</text>
+<path d="M270 375.6H270q3 0 3 3V396.6q0 3 -3 3H270z" fill="#4a525d"/>
+<text x="285" y="395.6" font-size="22" fill="#f0f6fc" font-weight="600">0.2%</text>
+<line x1="270" y1="132" x2="270" y2="416" stroke="#474d57" stroke-width="1.5"/>
+<line x1="30" y1="444" x2="730" y2="444" stroke="#3d444d" stroke-width="1.5"/>
+<text x="30" y="482" font-size="24" fill="#f0f6fc" font-weight="600">Marketing mix model</text>
+<text x="730" y="482" font-size="21" fill="#9198a1" text-anchor="end">R · VAR</text>
+</svg>

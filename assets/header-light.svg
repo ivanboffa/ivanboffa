@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1660 420" width="1660" height="420" role="img" aria-label="Ivan Boffa, marketing analyst and data scientist, Groningen, the Netherlands" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Ivan Boffa, marketing analyst and data scientist, Groningen, the Netherlands</title>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2341"/><stop offset="1" stop-color="#0f3a6e"/></linearGradient><clipPath id="c"><rect width="1660" height="420" rx="22"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1660" height="420" fill="url(#b)"/>
+<rect x="920" y="337.044" width="26" height="92.9558" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="962" y="328.092" width="26" height="101.908" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1004" y="330.751" width="26" height="99.2493" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1046" y="331.725" width="26" height="98.2752" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1088" y="120" width="26" height="310" rx="5" fill="#6aabf1" fill-opacity="1"/>
+<rect x="1130" y="142.334" width="26" height="287.666" rx="5" fill="#6aabf1" fill-opacity="1"/>
+<rect x="1172" y="363.035" width="26" height="66.9654" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1214" y="371.899" width="26" height="58.1009" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1256" y="374.533" width="26" height="55.4673" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1298" y="386.387" width="26" height="43.6132" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1340" y="378.527" width="26" height="51.4735" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1382" y="385.706" width="26" height="44.2943" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1424" y="381.154" width="26" height="48.846" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1466" y="385.722" width="26" height="44.2778" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1508" y="388.439" width="26" height="41.5607" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+<rect x="1550" y="397.166" width="26" height="32.8335" rx="5" fill="#3b6ea8" fill-opacity="0.55"/>
+</g>
+<text x="84" y="176" font-size="96" fill="#ffffff" font-weight="600">Ivan Boffa</text>
+<text x="86" y="246" font-size="44" fill="#cce3fd">Marketing analyst &amp; data scientist</text>
+<text x="86" y="322" font-size="32" fill="#9dc8f7">Pricing, targeting and retention,</text>
+<text x="86" y="364" font-size="32" fill="#9dc8f7">from raw data to a decision</text>
+</svg>
